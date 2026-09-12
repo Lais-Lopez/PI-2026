@@ -1,14 +1,12 @@
-Claro. Abaixo está uma proposta de projeto para a **GARCIA DE MASE – ODONTOLOGIA ESPECIALIZADA**, estruturada para você utilizar como base de um projeto de portfólio e já transformar em um `README.md`.
+# GARCIA DI MASE – ODONTOLOGIA ESPECIALIZADA
 
-# GARCIA DE MASE – ODONTOLOGIA ESPECIALIZADA
-
-Projeto de desenvolvimento de uma plataforma web institucional para a **GARCIA DE MASE – ODONTOLOGIA ESPECIALIZADA**, com o objetivo de apresentar a clínica, seus profissionais, especialidades e serviços odontológicos, além de facilitar o contato e o agendamento de consultas.
+Projeto de desenvolvimento de uma plataforma web institucional para a **GARCIA DI MASE – ODONTOLOGIA ESPECIALIZADA**, com o objetivo de apresentar a clínica, seus profissionais, especialidades e serviços odontológicos, além de facilitar o contato e o agendamento de consultas.
 
 ---
 
 ## Sobre o Projeto
 
-O projeto tem como objetivo criar uma presença digital moderna, profissional e responsiva para a clínica odontológica **GARCIA DE MASE – ODONTOLOGIA ESPECIALIZADA**.
+O projeto tem como objetivo criar uma presença digital moderna, profissional e responsiva para a clínica odontológica **GARCIA DI MASE – ODONTOLOGIA ESPECIALIZADA**.
 
 A plataforma permitirá que pacientes encontrem informações sobre os tratamentos oferecidos, conheçam a estrutura da clínica, consultem informações sobre os profissionais e entrem em contato para solicitar um atendimento.
 
@@ -151,9 +149,7 @@ Procedimentos estéticos e funcionais da região orofacial, realizados mediante 
 * Procedimentos estéticos
 * Planejamento individualizado
 * Acompanhamento profissional
-
-> Os serviços apresentados devem ser ajustados de acordo com os procedimentos efetivamente oferecidos pela clínica e realizados por profissionais habilitados.
-
+* 
 ---
 
 # Funcionalidades
@@ -283,7 +279,7 @@ Como evolução do projeto, poderá ser implementado um painel administrativo.
 Uma possível arquitetura:
 
 ```text
-GARCIA-DE-MASE-ODONTOLOGIA
+GARCIA-DI-MASE-ODONTOLOGIA
 │
 ├── frontend
 │   ├── pages
@@ -303,12 +299,6 @@ GARCIA-DE-MASE-ODONTOLOGIA
 ├── database
 │   ├── scripts
 │   └── migrations
-│
-├── tests
-│   ├── unit
-│   ├── integration
-│   └── api
-│
 ├── docs
 │
 ├── .gitignore
@@ -343,58 +333,11 @@ Possível implementação:
 
 * PostgreSQL
 
-## Testes
-
-* JUnit
-* Rest Assured
-* Mockito
-* Postman
-* Testes de API
-* Testes de integração
-
 ## DevOps
 
 * Git
 * GitHub
 * Docker
-* GitHub Actions
-* CI/CD
-
-## Qualidade
-
-O projeto poderá utilizar:
-
-* Testes funcionais
-* Testes de API
-* Testes de integração
-* Testes de regressão
-* Testes de validação de dados
-* Testes de responsividade
-* Testes de acessibilidade
-* Testes de segurança
-* Testes de performance
-
----
-
-# Testes de API
-
-Caso o projeto possua uma API REST, alguns endpoints poderão ser:
-
-```text
-GET    /api/servicos
-GET    /api/servicos/{id}
-
-GET    /api/especialidades
-GET    /api/especialidades/{id}
-
-GET    /api/profissionais
-GET    /api/profissionais/{id}
-
-POST   /api/agendamentos
-GET    /api/agendamentos/{id}
-
-POST   /api/contatos
-```
 
 ---
 
@@ -525,75 +468,6 @@ Para encerrar:
 ```bash
 docker compose down
 ```
-
----
-
-# CI/CD
-
-Pipeline planejada:
-
-```text
-Git Push
-   ↓
-Build
-   ↓
-Testes Unitários
-   ↓
-Testes de API
-   ↓
-Testes de Integração
-   ↓
-Relatório
-   ↓
-Quality Gate
-   ↓
-Deploy
-```
-
----
-
-# Estratégia de Qualidade
-
-A estratégia de QA do projeto contempla:
-
-* Levantamento de requisitos
-* Análise de riscos
-* Planejamento de testes
-* Criação de cenários
-* Testes funcionais
-* Testes exploratórios
-* Automação de API
-* Testes de integração
-* Testes de regressão
-* Validação de contratos
-* Testes de dados
-* Testes de segurança
-* Testes de acessibilidade
-* Testes de responsividade
-* Testes de performance
-
----
-
-# Evidências e Relatórios
-
-Os testes automatizados poderão gerar relatórios contendo:
-
-* Quantidade de testes executados
-* Testes aprovados
-* Testes reprovados
-* Tempo de execução
-* Evidências
-* Logs
-* Informações de falhas
-
-Ferramentas possíveis:
-
-```text
-Allure Report
-JUnit Report
-GitHub Actions
-```
-
 ---
 
 # Roadmap
@@ -606,17 +480,11 @@ GitHub Actions
 * [ ] Criar página da equipe
 * [ ] Implementar formulário de contato
 * [ ] Implementar solicitação de agendamento
-* [ ] Criar API REST
 * [ ] Criar banco de dados
 * [ ] Implementar autenticação administrativa
-* [ ] Criar testes unitários
-* [ ] Criar testes de API
-* [ ] Implementar automação
-* [ ] Criar pipeline CI/CD
 * [ ] Implementar geração automática de relatórios
 * [ ] Implementar Docker
 * [ ] Realizar testes de acessibilidade
-* [ ] Realizar testes de performance
 * [ ] Realizar testes de segurança
 * [ ] Deploy da aplicação
 
@@ -630,7 +498,7 @@ GitHub Actions
 
 # Projeto
 
-**GARCIA DE MASE – ODONTOLOGIA ESPECIALIZADA**
+**GARCIA DI MASE – ODONTOLOGIA ESPECIALIZADA**
 
 Sistema web institucional para divulgação de serviços odontológicos, apresentação de profissionais e solicitação de atendimento.
 
